@@ -19,6 +19,7 @@ Early, mid, late and ultra late game stats:
 * how active they player is
 * how many attacks
 * units killed
+Link new units to bases where they are built
 
 # Advanced detection
 Detect multi prone action (harras, defence?)
