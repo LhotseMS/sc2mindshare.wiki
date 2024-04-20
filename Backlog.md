@@ -24,4 +24,6 @@ Detect multi prone action (harras, defence?)
 * how long is player in each location
 * is each location attack or defence
 
+First time unit entering the battlefield
+
 
