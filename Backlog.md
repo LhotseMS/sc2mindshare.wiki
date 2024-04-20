@@ -13,6 +13,8 @@ Link events for attack and defense based on units killed target
 * belonging to control group
 * being in the same location
 
+Detect location shortcuts - check if camera gets to an exact location.
+
 # Group events to game concepts 
 APM
 Early, mid, late and ultra late game stats: 
