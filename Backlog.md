@@ -1,10 +1,13 @@
 Create issues based on these ideas:
 
+Refactor
+* unify reference to player in different event types
+
 Control groups 
 * when changed
 * what are the units in each
 * Node when control group is created or edited
-* 
+* unit types for CGs
 
 Link events for attack and defense based on units killed target 
 * belonging to control group
